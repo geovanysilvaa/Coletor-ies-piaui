@@ -1,0 +1,26 @@
+2026-12-06 10:31:38,911 [INFO] HTTP Request: GET https://ufpi.br/robots.txt "HTTP/1.1 200 OK"
+2026-12-06 10:31:38,916 [INFO] robots.txt ufpi.br -> PERMITIDO para https://ufpi.br/
+2026-12-06 10:31:39,041 [INFO] HTTP Request: GET https://ufpi.br/ "HTTP/1.1 200 OK"
+2026-12-06 10:31:39,388 [INFO] UFPI: 20 itens no HTML estático
+2026-12-06 10:31:41,499 [INFO] HTTP Request: GET https://uespi.br/robots.txt "HTTP/1.1 200 OK"
+2026-12-06 10:31:41,500 [INFO] robots.txt uespi.br -> PERMITIDO para https://uespi.br/
+2026-12-06 10:31:42,537 [INFO] HTTP Request: GET https://uespi.br/ "HTTP/1.1 200 OK"
+2026-12-06 10:31:43,032 [INFO] UESPI: 8 itens no HTML estático
+2026-12-06 10:31:46,192 [INFO] HTTP Request: GET https://www.ifpi.edu.br/robots.txt "HTTP/1.1 200 OK"
+2026-12-06 10:31:46,196 [INFO] robots.txt www.ifpi.edu.br -> PERMITIDO para https://www.ifpi.edu.br/noticias
+2026-12-06 10:31:46,874 [INFO] HTTP Request: GET https://www.ifpi.edu.br/noticias "HTTP/1.1 200 OK"
+2026-12-06 10:31:46,961 [INFO] IFPI: 30 itens no HTML estático
+2026-12-06 10:31:46,981 [INFO] Exportados 28 registros para ies_piaui_dados.json e ies_piaui_dados.csv
+2026-12-06 10:38:30,370 [INFO] HTTP Request: GET https://ufpi.br/robots.txt "HTTP/1.1 200 OK"
+2026-12-06 10:38:30,375 [INFO] robots.txt ufpi.br -> PERMITIDO para https://ufpi.br/
+2026-12-06 10:38:30,500 [INFO] HTTP Request: GET https://ufpi.br/ "HTTP/1.1 200 OK"
+2026-12-06 10:38:30,782 [INFO] UFPI: 20 itens no HTML estático
+2026-12-06 10:38:32,853 [INFO] HTTP Request: GET https://uespi.br/robots.txt "HTTP/1.1 200 OK"
+2026-12-06 10:38:32,854 [INFO] robots.txt uespi.br -> PERMITIDO para https://uespi.br/
+2026-12-06 10:38:34,073 [INFO] HTTP Request: GET https://uespi.br/ "HTTP/1.1 200 OK"
+2026-12-06 10:38:34,171 [INFO] UESPI: 8 itens no HTML estático
+2026-12-06 10:38:36,948 [INFO] HTTP Request: GET https://www.ifpi.edu.br/robots.txt "HTTP/1.1 200 OK"
+2026-12-06 10:38:36,950 [INFO] robots.txt www.ifpi.edu.br -> PERMITIDO para https://www.ifpi.edu.br/noticias
+2026-12-06 10:38:37,613 [INFO] HTTP Request: GET https://www.ifpi.edu.br/noticias "HTTP/1.1 200 OK"
+2026-12-06 10:38:37,702 [INFO] IFPI: 30 itens no HTML estático
+2026-12-06 10:38:37,718 [INFO] Exportados 28 registros para ies_piaui_dados.json e ies_piaui_dados.csv
