@@ -24,3 +24,108 @@
 2026-12-06 10:38:37,613 [INFO] HTTP Request: GET https://www.ifpi.edu.br/noticias "HTTP/1.1 200 OK"
 2026-12-06 10:38:37,702 [INFO] IFPI: 30 itens no HTML estático
 2026-12-06 10:38:37,718 [INFO] Exportados 28 registros para ies_piaui_dados.json e ies_piaui_dados.csv
+2026-12-06 11:36:16,817 [INFO] HTTP Request: GET https://ufpi.br/robots.txt "HTTP/1.1 200 OK"
+2026-12-06 11:36:16,823 [INFO] robots.txt ufpi.br -> PERMITIDO para https://ufpi.br/
+2026-12-06 11:36:17,117 [INFO] HTTP Request: GET https://ufpi.br/ "HTTP/1.1 200 OK"
+2026-12-06 11:36:17,337 [INFO] UFPI: 20 itens no HTML estático
+2026-12-06 11:36:19,411 [INFO] HTTP Request: GET https://uespi.br/robots.txt "HTTP/1.1 200 OK"
+2026-12-06 11:36:19,412 [INFO] robots.txt uespi.br -> PERMITIDO para https://uespi.br/
+2026-12-06 11:36:20,431 [INFO] HTTP Request: GET https://uespi.br/ "HTTP/1.1 200 OK"
+2026-12-06 11:36:20,551 [INFO] UESPI: 8 itens no HTML estático
+2026-12-06 11:36:23,346 [INFO] HTTP Request: GET https://www.ifpi.edu.br/robots.txt "HTTP/1.1 200 OK"
+2026-12-06 11:36:23,347 [INFO] robots.txt www.ifpi.edu.br -> PERMITIDO para https://www.ifpi.edu.br/noticias
+2026-12-06 11:36:26,051 [INFO] HTTP Request: GET https://www.ifpi.edu.br/noticias "HTTP/1.1 200 OK"
+2026-12-06 11:36:26,345 [INFO] IFPI: 30 itens no HTML estático
+2026-12-06 11:36:26,375 [INFO] Exportados 28 registros para ies_piaui_dados.json e ies_piaui_dados.csv
+2026-12-06 11:39:58,009 [INFO] HTTP Request: GET https://ufpi.br/robots.txt "HTTP/1.1 200 OK"
+2026-12-06 11:39:58,011 [INFO] robots.txt ufpi.br -> PERMITIDO para https://ufpi.br/
+2026-12-06 11:39:58,260 [INFO] HTTP Request: GET https://ufpi.br/ "HTTP/1.1 200 OK"
+2026-12-06 11:39:58,464 [INFO] UFPI: 20 itens no HTML estático
+2026-12-06 11:39:58,465 [INFO] UFPI: acionando fallback Selenium
+2026-12-06 11:40:00,535 [INFO] HTTP Request: GET https://uespi.br/robots.txt "HTTP/1.1 200 OK"
+2026-12-06 11:40:00,537 [INFO] robots.txt uespi.br -> PERMITIDO para https://uespi.br/
+2026-12-06 11:40:01,589 [INFO] HTTP Request: GET https://uespi.br/ "HTTP/1.1 200 OK"
+2026-12-06 11:40:01,701 [INFO] UESPI: 8 itens no HTML estático
+2026-12-06 11:40:01,702 [INFO] UESPI: acionando fallback Selenium
+2026-12-06 11:40:03,881 [INFO] HTTP Request: GET https://www.ifpi.edu.br/robots.txt "HTTP/1.1 200 OK"
+2026-12-06 11:40:03,883 [INFO] robots.txt www.ifpi.edu.br -> PERMITIDO para https://www.ifpi.edu.br/noticias
+2026-12-06 11:40:04,171 [INFO] HTTP Request: GET https://www.ifpi.edu.br/noticias "HTTP/1.1 200 OK"
+2026-12-06 11:40:04,246 [INFO] IFPI: 30 itens no HTML estático
+2026-12-06 11:40:04,246 [INFO] IFPI: acionando fallback Selenium
+2026-12-06 11:40:04,252 [INFO] Exportados 0 registros para ies_piaui_dados.json e ies_piaui_dados.csv
+2026-12-06 11:41:30,152 [INFO] HTTP Request: GET https://ufpi.br/robots.txt "HTTP/1.1 200 OK"
+2026-12-06 11:41:30,155 [INFO] robots.txt ufpi.br -> PERMITIDO para https://ufpi.br/
+2026-12-06 11:41:30,436 [INFO] HTTP Request: GET https://ufpi.br/ "HTTP/1.1 200 OK"
+2026-12-06 11:41:30,641 [INFO] UFPI: 20 itens no HTML estático
+2026-12-06 11:41:32,697 [INFO] HTTP Request: GET https://uespi.br/robots.txt "HTTP/1.1 200 OK"
+2026-12-06 11:41:32,700 [INFO] robots.txt uespi.br -> PERMITIDO para https://uespi.br/
+2026-12-06 11:41:33,734 [INFO] HTTP Request: GET https://uespi.br/ "HTTP/1.1 200 OK"
+2026-12-06 11:41:33,858 [INFO] UESPI: 8 itens no HTML estático
+2026-12-06 11:41:36,015 [INFO] HTTP Request: GET https://www.ifpi.edu.br/robots.txt "HTTP/1.1 200 OK"
+2026-12-06 11:41:36,017 [INFO] robots.txt www.ifpi.edu.br -> PERMITIDO para https://www.ifpi.edu.br/noticias
+2026-12-06 11:41:36,291 [INFO] HTTP Request: GET https://www.ifpi.edu.br/noticias "HTTP/1.1 200 OK"
+2026-12-06 11:41:36,360 [INFO] IFPI: 30 itens no HTML estático
+2026-12-06 11:41:36,368 [INFO] Exportados 28 registros para ies_piaui_dados.json e ies_piaui_dados.csv
+2026-12-06 11:42:10,860 [INFO] HTTP Request: GET https://ufpi.br/robots.txt "HTTP/1.1 200 OK"
+2026-12-06 11:42:10,862 [INFO] robots.txt ufpi.br -> PERMITIDO para https://ufpi.br/
+2026-12-06 11:42:10,997 [INFO] HTTP Request: GET https://ufpi.br/ "HTTP/1.1 200 OK"
+2026-12-06 11:42:11,233 [INFO] UFPI: 20 itens no HTML estático
+2026-12-06 11:42:11,233 [INFO] UFPI: acionando fallback Selenium (forçado)
+2026-12-06 11:43:06,213 [WARNING] Unable to configure the Chrome sandbox: setup.exe exited with exit code: 78
+2026-12-06 11:44:30,009 [INFO] HTTP Request: GET https://ufpi.br/robots.txt "HTTP/1.1 200 OK"
+2026-12-06 11:44:30,012 [INFO] robots.txt ufpi.br -> PERMITIDO para https://ufpi.br/
+2026-12-06 11:44:30,153 [INFO] HTTP Request: GET https://ufpi.br/ "HTTP/1.1 200 OK"
+2026-12-06 11:44:30,351 [INFO] UFPI: 20 itens no HTML estático
+2026-12-06 11:44:30,352 [INFO] UFPI: acionando fallback Selenium (forçado)
+2026-12-06 11:47:23,948 [INFO] HTTP Request: GET https://ufpi.br/robots.txt "HTTP/1.1 200 OK"
+2026-12-06 11:47:23,957 [INFO] robots.txt ufpi.br -> PERMITIDO para https://ufpi.br/
+2026-12-06 11:47:24,088 [INFO] HTTP Request: GET https://ufpi.br/ "HTTP/1.1 200 OK"
+2026-12-06 11:47:24,319 [INFO] UFPI: 20 itens no HTML estático
+2026-12-06 11:47:24,320 [INFO] UFPI: acionando fallback Selenium (forçado)
+2026-12-06 11:51:26,651 [WARNING] Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ReadTimeoutError("HTTPConnectionPool(host='localhost', port=49850): Read timed out. (read timeout=120)")': /session/dd33b1f6df47b4936c47324ccc14d675
+2026-12-06 11:52:29,547 [ERROR] UFPI: fallback Selenium falhou: HTTPConnectionPool(host='localhost', port=49850): Read timed out. (read timeout=120)
+2026-12-06 11:52:31,637 [INFO] HTTP Request: GET https://uespi.br/robots.txt "HTTP/1.1 200 OK"
+2026-12-06 11:52:31,641 [INFO] robots.txt uespi.br -> PERMITIDO para https://uespi.br/
+2026-12-06 11:52:32,692 [INFO] HTTP Request: GET https://uespi.br/ "HTTP/1.1 200 OK"
+2026-12-06 11:52:32,794 [INFO] UESPI: 8 itens no HTML estático
+2026-12-06 11:52:32,794 [INFO] UESPI: acionando fallback Selenium (forçado)
+2026-12-06 11:52:42,057 [INFO] UESPI: 8 itens via Selenium
+2026-12-06 11:52:44,324 [INFO] HTTP Request: GET https://www.ifpi.edu.br/robots.txt "HTTP/1.1 200 OK"
+2026-12-06 11:52:44,326 [INFO] robots.txt www.ifpi.edu.br -> PERMITIDO para https://www.ifpi.edu.br/noticias
+2026-12-06 11:52:44,617 [INFO] HTTP Request: GET https://www.ifpi.edu.br/noticias "HTTP/1.1 200 OK"
+2026-12-06 11:52:44,727 [INFO] IFPI: 30 itens no HTML estático
+2026-12-06 11:52:44,727 [INFO] IFPI: acionando fallback Selenium (forçado)
+2026-12-06 11:52:50,233 [INFO] IFPI: 30 itens via Selenium
+2026-12-06 11:52:50,262 [INFO] Exportados 28 registros para ies_piaui_dados.json e ies_piaui_dados.csv
+2026-12-06 12:27:09,511 [INFO] HTTP Request: GET https://ufpi.br/robots.txt "HTTP/1.1 200 OK"
+2026-12-06 12:27:09,515 [INFO] robots.txt ufpi.br -> PERMITIDO para https://ufpi.br/
+2026-12-06 12:27:09,656 [INFO] HTTP Request: GET https://ufpi.br/ "HTTP/1.1 200 OK"
+2026-12-06 12:27:09,831 [INFO] UFPI: 20 itens no HTML estático
+2026-12-06 12:27:09,831 [INFO] UFPI: acionando fallback Selenium (forçado)
+2026-12-06 12:27:18,828 [INFO] UFPI: 20 itens via Selenium
+2026-12-06 12:27:20,929 [INFO] HTTP Request: GET https://uespi.br/robots.txt "HTTP/1.1 200 OK"
+2026-12-06 12:27:20,930 [INFO] robots.txt uespi.br -> PERMITIDO para https://uespi.br/
+2026-12-06 12:27:21,921 [INFO] HTTP Request: GET https://uespi.br/ "HTTP/1.1 200 OK"
+2026-12-06 12:27:22,019 [INFO] UESPI: 8 itens no HTML estático
+2026-12-06 12:27:22,019 [INFO] UESPI: acionando fallback Selenium (forçado)
+2026-12-06 12:27:30,486 [INFO] UESPI: 8 itens via Selenium
+2026-12-06 12:27:32,765 [INFO] HTTP Request: GET https://www.ifpi.edu.br/robots.txt "HTTP/1.1 200 OK"
+2026-12-06 12:27:32,769 [INFO] robots.txt www.ifpi.edu.br -> PERMITIDO para https://www.ifpi.edu.br/noticias
+2026-12-06 12:27:33,127 [INFO] HTTP Request: GET https://www.ifpi.edu.br/noticias "HTTP/1.1 200 OK"
+2026-12-06 12:27:33,275 [INFO] IFPI: 30 itens no HTML estático
+2026-12-06 12:27:33,276 [INFO] IFPI: acionando fallback Selenium (forçado)
+2026-12-06 12:27:41,219 [INFO] IFPI: 30 itens via Selenium
+2026-12-06 12:27:41,250 [INFO] Exportados 28 registros para ies_piaui_dados.json e ies_piaui_dados.csv
+2026-12-06 12:28:58,586 [INFO] HTTP Request: GET https://ufpi.br/robots.txt "HTTP/1.1 200 OK"
+2026-12-06 12:28:58,588 [INFO] robots.txt ufpi.br -> PERMITIDO para https://ufpi.br/
+2026-12-06 12:28:58,884 [INFO] HTTP Request: GET https://ufpi.br/ "HTTP/1.1 200 OK"
+2026-12-06 12:28:59,028 [INFO] UFPI: 20 itens no HTML estático
+2026-12-06 12:29:01,211 [INFO] HTTP Request: GET https://uespi.br/robots.txt "HTTP/1.1 200 OK"
+2026-12-06 12:29:01,212 [INFO] robots.txt uespi.br -> PERMITIDO para https://uespi.br/
+2026-12-06 12:29:02,289 [INFO] HTTP Request: GET https://uespi.br/ "HTTP/1.1 200 OK"
+2026-12-06 12:29:02,451 [INFO] UESPI: 8 itens no HTML estático
+2026-12-06 12:29:04,628 [INFO] HTTP Request: GET https://www.ifpi.edu.br/robots.txt "HTTP/1.1 200 OK"
+2026-12-06 12:29:04,629 [INFO] robots.txt www.ifpi.edu.br -> PERMITIDO para https://www.ifpi.edu.br/noticias
+2026-12-06 12:29:04,915 [INFO] HTTP Request: GET https://www.ifpi.edu.br/noticias "HTTP/1.1 200 OK"
+2026-12-06 12:29:04,966 [INFO] IFPI: 30 itens no HTML estático
+2026-12-06 12:29:04,972 [INFO] Exportados 28 registros para ies_piaui_dados.json e ies_piaui_dados.csv

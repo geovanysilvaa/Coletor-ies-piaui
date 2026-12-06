@@ -4,6 +4,8 @@ from __future__ import annotations
 import csv
 import json
 import logging
+import os
+import re
 import ssl
 import time
 from dataclasses import dataclass
@@ -15,7 +17,6 @@ import httpx
 import truststore
 from bs4 import BeautifulSoup
 from pydantic import BaseModel, HttpUrl, ValidationError, field_validator
-import re  
 
 # ----------------------------------------------------------------- Config
 USER_AGENT = "ColetorIESPiaui/1.0 (atividade academica; ADS)"
@@ -123,6 +124,7 @@ def _extrair_data(texto: str) -> str:
     m = re.search(r"\d{2}/\d{2}/\d{4}", texto)
     return m.group(0) if m else texto
 
+
 def extrair_html(html: str, portal: Portal) -> list[dict]:
     """Parsing do HTML (estático ou renderizado) com BeautifulSoup."""
     soup = BeautifulSoup(html, "html.parser")
@@ -136,12 +138,14 @@ def extrair_html(html: str, portal: Portal) -> list[dict]:
         if url in vistos:
             continue
         vistos.add(url)
+        resumo = _texto(bloco.select_one(portal.resumo)) if portal.resumo else ""
+        data = _texto(bloco.select_one(portal.data)) if portal.data else ""
         itens.append({
             "instituicao": portal.sigla,
             "titulo": _texto(a),
             "url": url,
-            "resumo": _resumir(_texto(bloco.select_one(portal.resumo)) if portal.resumo else ""),
-            "data": _extrair_data(_texto(bloco.select_one(portal.data)) if portal.data else ""),
+            "resumo": _resumir(resumo),
+            "data": _extrair_data(data),
         })
     return itens
 
@@ -164,8 +168,10 @@ def coletar_selenium(portal: Portal) -> list[dict]:
     opts.add_argument("--headless=new")
     opts.add_argument(f"--user-agent={USER_AGENT}")
     opts.add_argument("--disable-gpu")
+    opts.page_load_strategy = "eager"   # não espera imagens/recursos externos
     driver = webdriver.Chrome(options=opts)
     try:
+        driver.set_page_load_timeout(30)  # limite explícito de carregamento
         driver.get(portal.url)
         WebDriverWait(driver, 15).until(
             EC.presence_of_element_located((By.CSS_SELECTOR, portal.link))
@@ -176,7 +182,7 @@ def coletar_selenium(portal: Portal) -> list[dict]:
 
 
 # ----------------------------------------------------------------- Etapa 4
-def validar(registros: list[dict]) -> list[PublicacaoIES]:
+def validar(registros: list[dict]) -> list[PublicacaoIES]: 
     validos: list[PublicacaoIES] = []
     for reg in registros:
         try:
@@ -200,11 +206,16 @@ def coletar_portal(client: httpx.Client, portal: Portal) -> list[PublicacaoIES]:
     except Exception as exc:
         log.error("%s: falha na coleta estática: %s", portal.sigla, exc)
 
-    if not registros:
-        log.info("%s: acionando fallback Selenium", portal.sigla)
+    # FORCAR_SELENIUM=1 serve só para demonstrar o fallback
+    forcar = os.getenv("FORCAR_SELENIUM") == "1"
+    if not registros or forcar:
+        log.info("%s: acionando fallback Selenium%s", portal.sigla,
+                 " (forçado)" if forcar else "")
         try:
-            registros = coletar_selenium(portal)
-            log.info("%s: %d itens via Selenium", portal.sigla, len(registros))
+            via_selenium = coletar_selenium(portal)
+            log.info("%s: %d itens via Selenium", portal.sigla, len(via_selenium))
+            if via_selenium:
+                registros = via_selenium
         except Exception as exc:
             log.error("%s: fallback Selenium falhou: %s", portal.sigla, exc)
 
@@ -213,9 +224,7 @@ def coletar_portal(client: httpx.Client, portal: Portal) -> list[PublicacaoIES]:
 
 # ----------------------------------------------------------------- Etapa 5
 def exportar(dados: list[PublicacaoIES]) -> None:
-    linhas = [
-        {**d.model_dump(), "url": str(d.url)} for d in dados
-    ]
+    linhas = [{**d.model_dump(), "url": str(d.url)} for d in dados]
     with SAIDA_JSON.open("w", encoding="utf-8") as f:
         json.dump(linhas, f, ensure_ascii=False, indent=2)
 
